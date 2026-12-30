@@ -11,7 +11,7 @@
   "homepage": "https://hushdraw.com/claude",
   "license": "MIT",
   "keywords": ["secret santa", "gift exchange", "white elephant", "draw names", "wishlist", "birthday", "christmas"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://hushdraw.com/claude",
   "supportUrl": "https://hushdraw.com/contact",
   "privacyPolicyUrl": "https://hushdraw.com/privacy",
