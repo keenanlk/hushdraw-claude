@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hushdraw": {
+      "type": "http",
+      "url": "https://hushdraw.com/mcp"
+    }
+  }
+}

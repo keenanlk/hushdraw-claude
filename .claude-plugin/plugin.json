@@ -1,0 +1,19 @@
+{
+  "name": "hushdraw",
+  "displayName": "Hushdraw",
+  "version": "1.0.0",
+  "description": "Set up a Secret Santa or white elephant in the chat and draw names privately, or make a wishlist to share.",
+  "author": {
+    "name": "Hushdraw",
+    "email": "hello@hushdraw.com",
+    "url": "https://hushdraw.com"
+  },
+  "homepage": "https://hushdraw.com/claude",
+  "license": "MIT",
+  "keywords": ["secret santa", "gift exchange", "white elephant", "draw names", "wishlist", "birthday", "christmas"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://hushdraw.com/claude",
+  "supportUrl": "https://hushdraw.com/contact",
+  "privacyPolicyUrl": "https://hushdraw.com/privacy",
+  "termsOfServiceUrl": "https://hushdraw.com/terms"
+}
